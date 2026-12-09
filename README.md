@@ -39,8 +39,10 @@ Please cite our paper on the Mini Wheelbot:
 
 ## Papers using the Mini Wheelbot Hardware
 The following papers use Mini Wheelbot:
-- [Henrik Hose, Jan Weisgerber, and Sebastian Trimpe. **"The Mini Wheelbot: A Testbed for Learning-based Balancing, Flips, and Articulated Driving"**, accepted to the IEEE International Conference on Robotics and Automation ICRA (2025).](http://arxiv.org/abs/2502.04582)
-- [Hose, Henrik, Paul Brunzema, Alexander von Rohr, Alexander Gräfe, Angela P. Schoellig, and Sebastian Trimpe. **"Fine-Tuning of Neural Network Approximate MPC without Retraining via Bayesian Optimization."** In CoRL Workshop on Safe and Robust Robot Learning for Operation in the Real World. 2024.](https://openreview.net/pdf?id=lSah6an1Ar)
+- [Henrik Hose, Jan Weisgerber, and Sebastian Trimpe. **"The Mini Wheelbot: A Testbed for Learning-based Balancing, Flips, and Articulated Driving"**, IEEE International Conference on Robotics and Automation (ICRA 2025).](https://arxiv.org/abs/2502.04582)
+- [Henrik Hose, Paul Brunzema, Alexander von Rohr, Alexander Gräfe, Angela P. Schoellig, and Sebastian Trimpe. **"Fine-Tuning of Neural Network Approximate MPC without Retraining via Bayesian Optimization."** In Robot Intelligence Technology and Applications (RiTA), Springer Nature, 2026.](https://arxiv.org/abs/2512.14350)
+- [Johanna Menn, David Stenger, and Sebastian Trimpe. **"Preferential Bayesian Optimization with Crash Feedback."** IEEE Robotics and Automation Letters (2026).](https://arxiv.org/abs/2604.01776)
+- [Paul Brunzema, Henrik Hose, and Sebastian Trimpe. **"Gibbs Variational Last Layers for Long-Horizon Dynamics Learning"**, Neural Information Processing Systems (NeurIPS 2026).](https://arxiv.org/abs/2611.02891)
 
 
 ## Structure of this Repo
